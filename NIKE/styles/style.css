@@ -1,0 +1,432 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.header {}
+
+.header__nav .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__nav {
+    background: #322E41;
+}
+
+.header__logo {}
+
+.header__list {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    padding: 23px;
+}
+
+.header__item {}
+
+.header__link {
+    text-decoration: none;
+    font-family: "Roboto";
+    font-size: 16px;
+    font-weight: 400;
+    color: #fff;
+
+}
+
+.content {
+    background: url(../images/bg.png) no-repeat center/ cover;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header__nmadr {
+    text-align: center;
+}
+
+.header__title {
+    font-size: 50px;
+    font-family: "Roboto";
+    font-weight: 700;
+    color: #fff;
+    padding-bottom: 15px;
+}
+
+.header__text {
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: 400;
+    color: #fff;
+}
+
+.header__text span {
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.header__list :hover {
+    background: #322E41;
+    color: #FFE600;
+}
+.product__top1-title {
+    font-size: 24px;
+    font-family: "Roboto";
+    font-weight: 700;
+    color: #2E2E3C;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.product__top1-title button {
+    font-size: 22px;
+    font-family: "Roboto";
+    font-weight: 400;
+    color: #fff;
+    background: #9A98EA;
+    border-radius: 4px;
+}
+
+.nmadur {
+    display: flex;
+    gap: 30px;
+
+}
+
+.product__box1 {
+    max-width: 350px;
+    width: 100%;
+    padding: 15px;
+    border: #D7D6DC solid 1px;
+    border-radius: 4px;
+
+}
+
+.product__box1 img {
+    max-width: 320px;
+    width: 100%;
+    height: 263px;
+}
+
+.product__box1-title {
+    font-size: 22px;
+    font-family: "Roboto";
+    font-weight: 700;
+    color: #2C2A2A;
+    padding: 10px 0;
+}
+
+.product__box1-text {
+    font-size: 16px;
+    font-family: "Roboto";
+    font-weight: 300;
+    color: #9B9B9B;
+    text-align: justify;
+    width: 320px;
+    padding-bottom: 10px;
+}
+
+.product__box1-button {
+    background: #DFC900;
+    color: #050505;
+    font-size: 22px;
+    font-family: "Roboto";
+    font-weight: 700;
+    text-align: center;
+    width: 320px;
+    padding: 11px;
+    border-radius: 3px;
+}
+
+.product__box1-button:hover {
+    background: #050505;
+    color: #FFE600;
+}
+.product__top2-title {
+    font-size: 24px;
+    font-family: "Roboto";
+    font-weight: 700;
+    color: #2E2E3C;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.product__top2-title button {
+    font-size: 22px;
+    font-family: "Roboto";
+    font-weight: 400;
+    color: #fff;
+    background: #9A98EA;
+    border-radius: 4px;
+}
+
+.info2 {
+    display: flex;
+    justify-content: center;
+}
+
+.product__top2-box1 {
+    padding: 78px 98px;
+}
+
+.title {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+}
+
+.product_top2-title {
+    font-size: 23px;
+    font-family: "Roboto";
+    font-weight: 700;
+    color: #000;
+}
+
+.product__top2-narx {
+    font-size: 20px;
+    font-family: "Roboto";
+    font-weight: 400;
+    color: #000;
+}
+
+.product__top2-text {
+    font-size: 20px;
+    font-family: "Roboto";
+    font-weight: 400;
+    color: #6A6A6A;
+    width: 540px;
+}
+
+.button {
+    display: flex;
+    gap: 30px;
+    padding-top: 21px;
+}
+
+.button2 {
+    background: #DFC900;
+    width: 255px;
+    font-size: 22px;
+    font-family: "Roboto";
+    font-weight: 700;
+    color: #050505;
+    border-radius: 3px;
+    padding: 11px;
+
+}
+
+.product__top2-box2 {
+    width: 700px;
+    height: 500px;
+}
+
+.product__top3 {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 30px;
+
+}
+
+.boxx1 {
+    max-width: 330px;
+    width: 100%;
+    height: 440px;
+    border: #A0A0A0 solid 1px;
+
+}
+
+.titlee {
+    font-size: 22px;
+    font-family: "Roboto";
+    font-weight: 700;
+    color: #000;
+    line-height: 18px;
+    padding: 15px 37px 10px 15px;
+}
+
+.textt {
+    font-size: 16px;
+    font-family: "Roboto";
+    font-weight: 400;
+    color: #6A6A6A;
+    line-height: 100%;
+    padding: 0 15px 10px 15px;
+}
+
+.mmm {
+    display: flex;
+    margin-bottom: 15px;
+
+}
+
+.Button {
+    background: #DFC900;
+    width: 223px;
+    height: 48px;
+    font-size: 22px;
+    font-family: "Roboto";
+    font-weight: 700;
+    color: #050505;
+    border-radius: 3px;
+    margin: 0 32px 0 15px;
+}
+
+.ttext {
+    font-size: 20px;
+    font-family: "Roboto";
+    font-weight: 400;
+    color: #000;
+    display: flex;
+    align-items: center;
+}
+
+.product__top4 {
+    background: url(../images/bg2.png) no-repeat center/ cover;
+    height: 557px;
+}
+
+.boox {
+    background: #BABABA80;
+    width: 400px;
+    height: 154px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: 50px;
+    margin-top: 40px;
+
+}
+
+.Title, .texxt {
+    font-size: 40px;
+    font-family: "Roboto";
+    font-weight: 700;
+    color: #fff;
+}
+.hhh {
+    display: flex;
+    justify-content: center;
+}
+
+.TEXT {
+    font-size: 24px;
+    font-family: "Roboto";
+    font-weight: 700;
+    color: #2E2E3C;
+    border: 1px solid #000;
+    border-radius: 4px;
+    width: 266px;
+    height: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+
+}
+
+.product__top5 .container {
+    display: flex;
+    gap: 30px;
+}
+
+.BOX1 {
+    background-image: url(../images/5.1.png);
+    width: 350px;
+    height: 502px;
+}
+
+.BOX2 {
+    background-image: url(../images/5.2.png);
+    width: 350px;
+    height: 502px;
+}
+
+.BOX3 {
+    background-image: url(../images/5.3.png);
+    width: 350px;
+    height: 502px;
+}
+
+.texxxt {
+    font-size: 24px;
+    font-family: "Roboto";
+    font-weight: 700;
+    color: #fff;
+    line-height: 24px;
+    padding: 439px 15px 15px;
+
+}
+
+.footer {
+    background-color: #322E41;
+    margin-top: 50px;
+}
+
+.footer .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer__logo {
+    margin: 22px 0 28px;
+}
+.footer__list {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    padding-bottom: 23px;
+}
+.footer__link {
+    font-size: 16px;
+    font-family: "Roboto";
+    font-weight: 400;
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer__list :hover {
+    color: #FFE600;
+}
+
+.footer_nmadr {
+    background: #1E1A29;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.NMADR {
+    font-size: 16px;
+    font-family: "Roboto";
+    font-weight: 400;
+    color: #fff;
+}
+
+.NMADR span {
+    font-size: 16px;
+    font-family: "Roboto";
+    font-weight: 700;
+    color: #fff;
+
+}
